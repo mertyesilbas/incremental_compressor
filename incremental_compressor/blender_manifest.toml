@@ -1,0 +1,36 @@
+schema_version = "1.0.0"
+
+id = "incremental_compressor"
+version = "1.0.0"
+name = "Incremental Compressor"
+tagline = "Archive and compress old save versions to reclaim disk space"
+maintainer = "Mert Yeşilbaş <mert.yesilbas.888@gmail.com>"
+type = "add-on"
+
+# Shown on the listing as the Website and "Report Issues" links. Reviewers look
+# for somewhere to file bugs, so fill these in before submitting.
+# website = "https://github.com/<user>/incremental-compressor"
+# support = "https://github.com/<user>/incremental-compressor/issues"
+
+tags = ["Pipeline", "System"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 Mert Yeşilbaş",
+]
+
+# The add-on reads, compresses and deletes previous .blend versions on disk.
+# It never connects to the internet, so no network permission is requested.
+[permissions]
+files = "Compress and remove old .blend backups next to your saved file"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+]

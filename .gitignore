@@ -1,0 +1,20 @@
+# Build output — the released package belongs on GitHub Releases, not in the tree,
+# so it can never drift out of sync with the source it was built from.
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Test scratch
+tests/bltmp_*/
+
+# Add-on scratch files, in case a project folder is ever opened here
+*.part
+*.lock
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
