@@ -7,10 +7,9 @@ tagline = "Archive and compress old save versions to reclaim disk space"
 maintainer = "Mert Yeşilbaş <mert.yesilbas.888@gmail.com>"
 type = "add-on"
 
-# Shown on the listing as the Website and "Report Issues" links. Reviewers look
-# for somewhere to file bugs, so fill these in before submitting.
-# website = "https://github.com/<user>/incremental-compressor"
-# support = "https://github.com/<user>/incremental-compressor/issues"
+# Shown on the listing as the Website and "Report Issues" links.
+website = "https://github.com/mertyesilbas/incremental_compressor"
+support = "https://github.com/mertyesilbas/incremental_compressor/issues"
 
 tags = ["Pipeline", "System"]
 
